@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cosmic Production Privacy Policy</title>
+</head>
+<body>
+  <main>
+    <h1>Cosmic Production Privacy Policy</h1>
+    <p><strong>Effective date:</strong> May 21, 2026</p>
+
+    <h2>1. Introduction</h2>
+    <p>Cosmic Production d.o.o. ("we", "us", "our") operates the Cosmic Production iOS and Android apps and the companion web application at <a href="https://app.cosmicproduction.hr">app.cosmicproduction.hr</a>. This Privacy Policy explains how we collect, use, store, and protect your personal data in accordance with the EU General Data Protection Regulation (GDPR) and the Croatian Act on the Implementation of the General Data Protection Regulation.</p>
+
+    <h2>2. Data controller</h2>
+    <p><strong>Cosmic Production d.o.o.</strong><br>
+    Split, Croatia<br>
+    OIB: 67085310627<br>
+    Privacy contact: <a href="mailto:privacy@cosmicproduction.hr">privacy@cosmicproduction.hr</a></p>
+
+    <h2>3. What data we collect</h2>
+
+    <h3>3.1 Account data (all users)</h3>
+    <ul>
+      <li>Full name</li>
+      <li>Email address</li>
+      <li>Phone number (optional, for booking and worker contact)</li>
+      <li>Authentication credentials (password is stored as a salted hash by our auth provider; we never see your plaintext password)</li>
+      <li>Role within the platform (customer, partner, staff, worker)</li>
+    </ul>
+
+    <h3>3.2 Customer data (rental clients and partners)</h3>
+    <ul>
+      <li>Company name and billing address (for invoiced bookings)</li>
+      <li>Booking history: dates, venue, equipment requested, notes you provided</li>
+      <li>Quote history: line items, totals, acceptance status</li>
+      <li>Signed event agreements (eIDAS simple electronic signature, audit trail timestamps and IP address)</li>
+    </ul>
+
+    <h3>3.3 Worker data (field, freelance, and office staff)</h3>
+    <ul>
+      <li>Assignment history: which events you were offered, accepted, declined, or worked</li>
+      <li>Check-in and check-out events with timestamp and geolocation coordinates of the venue (only captured when you tap the in-app check-in button)</li>
+      <li>Task checklist completions</li>
+      <li>Material and damage logs you submit</li>
+      <li>Photos you capture in-app (setup proof, damage report, reference, breakdown) and any captions you add</li>
+    </ul>
+
+    <h3>3.4 Technical data</h3>
+    <ul>
+      <li>IP address (logged by our hosting provider for security)</li>
+      <li>Device type and operating system</li>
+      <li>Authentication session tokens (stored locally on your device&apos;s secure storage)</li>
+      <li>Activity logs (timestamps of actions you take inside the app)</li>
+    </ul>
+
+    <h2>4. Purposes and legal bases</h2>
+
+    <table border="1" cellpadding="6" cellspacing="0">
+      <thead>
+        <tr><th>Purpose</th><th>Legal basis</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Providing the booking, quote, and event management service</td><td>Performance of contract</td></tr>
+        <tr><td>Issuing quotes, invoices, and event agreements</td><td>Performance of contract</td></tr>
+        <tr><td>Worker assignment, check-in, and task tracking</td><td>Performance of contract / legitimate interest</td></tr>
+        <tr><td>Storing photos and material logs for event documentation</td><td>Performance of contract</td></tr>
+        <tr><td>Securing the platform and detecting abuse</td><td>Legitimate interest</td></tr>
+        <tr><td>Customer support communication</td><td>Legitimate interest</td></tr>
+        <tr><td>Service improvement (anonymised usage patterns)</td><td>Legitimate interest</td></tr>
+        <tr><td>Sending operational emails (booking confirmation, quote ready, agreement signed)</td><td>Performance of contract</td></tr>
+        <tr><td>Compliance with accounting and tax law</td><td>Legal obligation</td></tr>
+      </tbody>
+    </table>
+
+    <h2>5. Where your data is stored and how it is secured</h2>
+
+    <h3>5.1 Storage location</h3>
+    <p>Your data is stored on servers inside the European Union via our infrastructure partner Supabase (eu-north-1 region, Stockholm, Sweden). The app and web frontend are delivered via Cloudflare Workers; static legal pages are hosted on GitHub Pages.</p>
+
+    <h3>5.2 Security measures</h3>
+    <ul>
+      <li>Encryption in transit (TLS 1.3) for every connection between the app and our backend</li>
+      <li>Encryption at rest (AES-256) on our database and object storage</li>
+      <li>Row-level security policies enforce that you can only access data scoped to your account and role</li>
+      <li>Authentication tokens are stored in the platform&apos;s secure storage (iOS Keychain / Android EncryptedSharedPreferences)</li>
+      <li>Operational access by Cosmic Production staff is logged and restricted by role</li>
+      <li>Automated backups</li>
+    </ul>
+
+    <h3>5.3 Retention periods</h3>
+    <ul>
+      <li><strong>Account data:</strong> until you delete your account, then permanently removed within 30 days (including from backups)</li>
+      <li><strong>Booking history and signed agreements:</strong> 7 years after the event, to satisfy commercial-evidence retention</li>
+      <li><strong>Quotes and invoices:</strong> 11 years (Croatian Accounting Act, Narodne novine 78/15)</li>
+      <li><strong>Worker check-in and job records:</strong> until you delete your account or 5 years, whichever is shorter</li>
+      <li><strong>Activity logs:</strong> 90 days</li>
+      <li><strong>Photos you upload:</strong> until you or staff delete them, or up to 5 years after the related event</li>
+    </ul>
+
+    <h2>6. Sharing data with third parties</h2>
+    <p>We share data only with the processors needed to run the service:</p>
+    <ul>
+      <li><strong>Supabase (Supabase Inc., processed in EU):</strong> database, authentication, file storage</li>
+      <li><strong>Cloudflare (Cloudflare Inc.):</strong> application hosting, CDN, DDoS protection</li>
+      <li><strong>Google Workspace (Google Ireland Ltd.):</strong> sending operational emails from staff Gmail accounts (only when staff explicitly send a quote or agreement)</li>
+      <li><strong>Apple Inc. / Google LLC:</strong> push notification delivery, app distribution</li>
+    </ul>
+    <p>All processors are bound by Data Processing Agreements (DPA) and provide appropriate GDPR safeguards. We do not sell your personal data and do not use it for advertising profiling.</p>
+
+    <h2>7. Your rights</h2>
+    <p>Under the GDPR you have the following rights:</p>
+    <ul>
+      <li><strong>Right of access:</strong> request a copy of your personal data</li>
+      <li><strong>Right to rectification:</strong> correct inaccurate data</li>
+      <li><strong>Right to erasure ("right to be forgotten"):</strong> request deletion of your data &mdash; see <a href="account-deletion.html">Account Deletion</a></li>
+      <li><strong>Right to restriction:</strong> limit how we process your data</li>
+      <li><strong>Right to portability:</strong> obtain your data in a machine-readable format</li>
+      <li><strong>Right to object:</strong> object to processing based on legitimate interest</li>
+      <li><strong>Right to withdraw consent:</strong> for any processing based on consent</li>
+    </ul>
+    <p>Email <a href="mailto:privacy@cosmicproduction.hr">privacy@cosmicproduction.hr</a> to exercise any of these rights. We respond within 30 days as required by GDPR.</p>
+
+    <h2>8. Permissions the app may request</h2>
+    <ul>
+      <li><strong>Camera</strong> &mdash; only when you tap "Capture photo" to attach setup, damage, or reference photos to a job. Photos go directly to your event in our private object storage; we do not access the camera in the background.</li>
+      <li><strong>Photo library</strong> &mdash; only when you choose to attach an existing photo to a job.</li>
+      <li><strong>Location (when in use)</strong> &mdash; only when you tap "Check in" to record your arrival at a job site. We capture a single coordinate at the moment of check-in and store it alongside the event record. We do not track your location in the background and we do not share location with third parties.</li>
+      <li><strong>Notifications</strong> &mdash; optional. Used to notify you when a quote is ready, when an agreement is signed, or when a new job is offered.</li>
+    </ul>
+    <p>You can revoke any of these permissions at any time in your device settings.</p>
+
+    <h2>9. Cookies and analytics</h2>
+    <p>The native iOS and Android apps do not use cookies. The companion web app uses essential cookies for authentication and security (these are required for the app to work).</p>
+    <p>We do not use third-party advertising SDKs and we do not track you across other apps or websites. The apps do not include AdMob, Facebook SDK, or similar advertising or analytics SDKs in v1.0.</p>
+
+    <h2>10. Transfers outside the EU</h2>
+    <p>Your data primarily stays inside the EU. Where transfer outside the EU is necessary for technical operations (for example, push notification routing through Apple or Google), we rely on Standard Contractual Clauses (SCC) or the EU-US Data Privacy Framework where applicable.</p>
+
+    <h2>11. Children</h2>
+    <p>The Cosmic Production service is intended for business use only. We do not knowingly collect personal data from anyone under 18. If we learn that we have collected such data, we will delete it immediately.</p>
+
+    <h2>12. Changes to this policy</h2>
+    <p>We may update this Privacy Policy. We will notify you of material changes via email or an in-app notice at least 30 days before they take effect.</p>
+
+    <h2>13. Complaints</h2>
+    <p>If you believe we have violated your data protection rights, you may file a complaint with the competent supervisory authority:</p>
+    <p><strong>Agencija za zaštitu osobnih podataka (AZOP)</strong><br>
+    Selska cesta 136, 10000 Zagreb<br>
+    Web: <a href="https://azop.hr">azop.hr</a></p>
+
+    <h2>14. Contact</h2>
+    <p>For any privacy-related questions:</p>
+    <p><strong>Cosmic Production d.o.o.</strong><br>
+    Split, Croatia<br>
+    OIB: 67085310627<br>
+    Email: <a href="mailto:privacy@cosmicproduction.hr">privacy@cosmicproduction.hr</a></p>
+
+    <hr>
+    <p><a href="index.html">Home</a> &middot; <a href="terms.html">Terms of Use</a> &middot; <a href="account-deletion.html">Account Deletion</a> &middot; <a href="support.html">Support</a></p>
+  </main>
+</body>
+</html>
